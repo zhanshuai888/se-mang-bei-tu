@@ -1,0 +1,501 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		88874D30A27A4AED9CC7C747 /* SeMangBeiTuApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0533500476E5395A5108EA2 /* SeMangBeiTuApp.swift */; };
+		35C129236A0067C788545EC9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE1CD5EAD37EE7672BF0382E /* ContentView.swift */; };
+		FD841DF1C8D6733DBADB3A38 /* PlateData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C6366EA1CF9A48A69DCF98A /* PlateData.swift */; };
+		927ADCC47FD18B64BA91734E /* StudyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65FA1579F6AB174F608165B2 /* StudyView.swift */; };
+		F10BAE8330878D8FCFED3230 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA43FD5C72DE629B171FEF07 /* QuizView.swift */; };
+		75E073C3252BEDDF1E2AF405 /* CheatSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD178E09B7510881B00B374B /* CheatSheetView.swift */; };
+		11D6F2E891C82F6167F0FD99 /* AnimalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCFAA18A2880F59035C76E0F /* AnimalView.swift */; };
+		029139BE1FF77209C7C4B2C7 /* ishihara-38-test-plates-1.png in Resources */ = {isa = PBXBuildFile; fileRef = F6BE81992B7FF77FA517AABC /* ishihara-38-test-plates-1.png */; };
+		41DE79ECA5626B3BB658B378 /* ishihara-38-test-plates-2.png in Resources */ = {isa = PBXBuildFile; fileRef = 45970D6C75743A69C9B27830 /* ishihara-38-test-plates-2.png */; };
+		9CCEF49F977B4E6BE42A8053 /* ishihara-38-test-plates-3.png in Resources */ = {isa = PBXBuildFile; fileRef = 82AA1491B5B68064A9E4CF99 /* ishihara-38-test-plates-3.png */; };
+		006F053338C2D3240117B640 /* ishihara-38-test-plates-4.png in Resources */ = {isa = PBXBuildFile; fileRef = EC0C9A7B81269281E635EA82 /* ishihara-38-test-plates-4.png */; };
+		78996F2946707D76CABC93AC /* ishihara-38-test-plates-5.png in Resources */ = {isa = PBXBuildFile; fileRef = 1A774061C1E94E162AAD86D5 /* ishihara-38-test-plates-5.png */; };
+		ACE36DA9B7C2D414C5FEFC9D /* ishihara-38-test-plates-6.png in Resources */ = {isa = PBXBuildFile; fileRef = 3DEBC204E16E7046C443BE75 /* ishihara-38-test-plates-6.png */; };
+		5A28075FDA6D6795CC9118B8 /* ishihara-38-test-plates-7.png in Resources */ = {isa = PBXBuildFile; fileRef = A887A8AA0D7FC8EF4AA1F0D6 /* ishihara-38-test-plates-7.png */; };
+		B0D4089D391BB4A4BB86BE09 /* ishihara-38-test-plates-8.png in Resources */ = {isa = PBXBuildFile; fileRef = 2388D47CED0D04799F197FDB /* ishihara-38-test-plates-8.png */; };
+		9A4B9D202B888341C76C9511 /* ishihara-38-test-plates-9.png in Resources */ = {isa = PBXBuildFile; fileRef = 3249EBC859A5DB7E2612B966 /* ishihara-38-test-plates-9.png */; };
+		12E2D41ADBC5FACD99B3A765 /* ishihara-38-test-plates-10.png in Resources */ = {isa = PBXBuildFile; fileRef = 8A7FE2E1C44D80FEC8BF558B /* ishihara-38-test-plates-10.png */; };
+		392C6C57F0023F039B6F243D /* ishihara-38-test-plates-11.png in Resources */ = {isa = PBXBuildFile; fileRef = E5038D1D1F590662B61324F5 /* ishihara-38-test-plates-11.png */; };
+		68AC126B409D7B946D7AA18B /* ishihara-38-test-plates-12.png in Resources */ = {isa = PBXBuildFile; fileRef = A405012AFB619673A3AF8700 /* ishihara-38-test-plates-12.png */; };
+		B0E38C848BB2F69544A27C37 /* ishihara-38-test-plates-13.png in Resources */ = {isa = PBXBuildFile; fileRef = 17E67A73A5B06C932617C312 /* ishihara-38-test-plates-13.png */; };
+		5153EEA72F432646964510E6 /* ishihara-38-test-plates-14.png in Resources */ = {isa = PBXBuildFile; fileRef = 1A5BBB3CEB5F03F78474B57D /* ishihara-38-test-plates-14.png */; };
+		59E3FD9E064A899E60F024CF /* ishihara-38-test-plates-15.png in Resources */ = {isa = PBXBuildFile; fileRef = C34E7930316C02B1D3A697F2 /* ishihara-38-test-plates-15.png */; };
+		C8CAA956D2C04CAEE3A08DC6 /* ishihara-38-test-plates-16.png in Resources */ = {isa = PBXBuildFile; fileRef = DB122C23B2E650B787896E1D /* ishihara-38-test-plates-16.png */; };
+		C50B4305E2DAB66D6609A9A5 /* ishihara-38-test-plates-17.png in Resources */ = {isa = PBXBuildFile; fileRef = FF086663390277B2C6B20C36 /* ishihara-38-test-plates-17.png */; };
+		D1CB43C57F6515122AD7DA93 /* ishihara-38-test-plates-18.png in Resources */ = {isa = PBXBuildFile; fileRef = 5DA207334FE3F69FF6A01811 /* ishihara-38-test-plates-18.png */; };
+		A75046602946952FFE5ABACB /* ishihara-38-test-plates-19.png in Resources */ = {isa = PBXBuildFile; fileRef = F55150DE8D9D6EE514949763 /* ishihara-38-test-plates-19.png */; };
+		4A9E65EA907F0E5595C05D51 /* ishihara-38-test-plates-20.png in Resources */ = {isa = PBXBuildFile; fileRef = 3010964EB181DC92E858095A /* ishihara-38-test-plates-20.png */; };
+		1356BE5B26081F5356F16BC5 /* ishihara-38-test-plates-21.png in Resources */ = {isa = PBXBuildFile; fileRef = 404F04D4424DE0711EFD1D1C /* ishihara-38-test-plates-21.png */; };
+		2D7FEF373CAFF60D28FF8863 /* ishihara-38-test-plates-22.png in Resources */ = {isa = PBXBuildFile; fileRef = 24ACE5D703A5769EAEDDEF82 /* ishihara-38-test-plates-22.png */; };
+		05C860AF0894B3399E2FE424 /* ishihara-38-test-plates-23.png in Resources */ = {isa = PBXBuildFile; fileRef = 83259A9C16F992E4A7AEB616 /* ishihara-38-test-plates-23.png */; };
+		0CEC000681954C6619A819F9 /* ishihara-38-test-plates-24.png in Resources */ = {isa = PBXBuildFile; fileRef = 745BA5FA9A4AFB225CE633BA /* ishihara-38-test-plates-24.png */; };
+		2612BAC9055B14D86DF4C0F2 /* ishihara-38-test-plates-25.png in Resources */ = {isa = PBXBuildFile; fileRef = A4CA1F0090F2F72166627DCD /* ishihara-38-test-plates-25.png */; };
+		B18E7B9C8679ADB53CF0B652 /* ishihara-38-test-plates-26.png in Resources */ = {isa = PBXBuildFile; fileRef = D235A43755EB1B623D0F6BA2 /* ishihara-38-test-plates-26.png */; };
+		AEEE63A42F2C0D561A6E9279 /* ishihara-38-test-plates-27.png in Resources */ = {isa = PBXBuildFile; fileRef = 04CBFD8EA51D9EDE35EE448C /* ishihara-38-test-plates-27.png */; };
+		6189D4272BD538F4A0F15134 /* ishihara-38-test-plates-28.png in Resources */ = {isa = PBXBuildFile; fileRef = 3C8797D85FA83E76F54334B8 /* ishihara-38-test-plates-28.png */; };
+		12AD3BAD4F9F372BEADFE0CF /* ishihara-38-test-plates-29.png in Resources */ = {isa = PBXBuildFile; fileRef = B2B8989EE5CBEE2499CF20F3 /* ishihara-38-test-plates-29.png */; };
+		643E9B6ADB2C25EFDFEBDA0D /* ishihara-38-test-plates-30.png in Resources */ = {isa = PBXBuildFile; fileRef = 170D6596F74E0370F5B80004 /* ishihara-38-test-plates-30.png */; };
+		449564AF7EC71B3C09B09615 /* ishihara-38-test-plates-31.png in Resources */ = {isa = PBXBuildFile; fileRef = 1343603B6816CA386D29CA99 /* ishihara-38-test-plates-31.png */; };
+		3B7F01AD17FC5853D2B50A64 /* ishihara-38-test-plates-32.png in Resources */ = {isa = PBXBuildFile; fileRef = 52CF96B101578B0385E208CD /* ishihara-38-test-plates-32.png */; };
+		52CF48846F190132D520CF33 /* ishihara-38-test-plates-33.png in Resources */ = {isa = PBXBuildFile; fileRef = 4C283FE5FACC1443EAD28244 /* ishihara-38-test-plates-33.png */; };
+		ED3BCD52A0C659661D4A8F21 /* ishihara-38-test-plates-34.png in Resources */ = {isa = PBXBuildFile; fileRef = 8565A58EE3F09619C3056553 /* ishihara-38-test-plates-34.png */; };
+		FEC5F3B7C00C7559F5792867 /* ishihara-38-test-plates-35.png in Resources */ = {isa = PBXBuildFile; fileRef = 8DAD9EB7718BE40FD2732DD6 /* ishihara-38-test-plates-35.png */; };
+		A04EB5BB8BDEEB5ACDAC5EF6 /* ishihara-38-test-plates-36.png in Resources */ = {isa = PBXBuildFile; fileRef = 864FC349F023096316385558 /* ishihara-38-test-plates-36.png */; };
+		1A4A8236AD03F03B8D5C9C7E /* ishihara-38-test-plates-37.png in Resources */ = {isa = PBXBuildFile; fileRef = 5D334518B511CC605B999C78 /* ishihara-38-test-plates-37.png */; };
+		6F6FAC3AF1C55E3991EE0360 /* ishihara-38-test-plates-38.png in Resources */ = {isa = PBXBuildFile; fileRef = 7F166952BEFDAD3B8B1DCAE8 /* ishihara-38-test-plates-38.png */; };
+		BCDEA934D2501353B4C4CE9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6B15F9A3670966B625E9640D /* SeMangBeiTu.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SeMangBeiTu.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0533500476E5395A5108EA2 /* SeMangBeiTuApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeMangBeiTuApp.swift; sourceTree = "<group>"; };
+		BE1CD5EAD37EE7672BF0382E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9C6366EA1CF9A48A69DCF98A /* PlateData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateData.swift; sourceTree = "<group>"; };
+		65FA1579F6AB174F608165B2 /* StudyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyView.swift; sourceTree = "<group>"; };
+		EA43FD5C72DE629B171FEF07 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		AD178E09B7510881B00B374B /* CheatSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheatSheetView.swift; sourceTree = "<group>"; };
+		FCFAA18A2880F59035C76E0F /* AnimalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalView.swift; sourceTree = "<group>"; };
+		F6BE81992B7FF77FA517AABC /* ishihara-38-test-plates-1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-1.png; sourceTree = "<group>"; };
+		45970D6C75743A69C9B27830 /* ishihara-38-test-plates-2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-2.png; sourceTree = "<group>"; };
+		82AA1491B5B68064A9E4CF99 /* ishihara-38-test-plates-3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-3.png; sourceTree = "<group>"; };
+		EC0C9A7B81269281E635EA82 /* ishihara-38-test-plates-4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-4.png; sourceTree = "<group>"; };
+		1A774061C1E94E162AAD86D5 /* ishihara-38-test-plates-5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-5.png; sourceTree = "<group>"; };
+		3DEBC204E16E7046C443BE75 /* ishihara-38-test-plates-6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-6.png; sourceTree = "<group>"; };
+		A887A8AA0D7FC8EF4AA1F0D6 /* ishihara-38-test-plates-7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-7.png; sourceTree = "<group>"; };
+		2388D47CED0D04799F197FDB /* ishihara-38-test-plates-8.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-8.png; sourceTree = "<group>"; };
+		3249EBC859A5DB7E2612B966 /* ishihara-38-test-plates-9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-9.png; sourceTree = "<group>"; };
+		8A7FE2E1C44D80FEC8BF558B /* ishihara-38-test-plates-10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-10.png; sourceTree = "<group>"; };
+		E5038D1D1F590662B61324F5 /* ishihara-38-test-plates-11.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-11.png; sourceTree = "<group>"; };
+		A405012AFB619673A3AF8700 /* ishihara-38-test-plates-12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-12.png; sourceTree = "<group>"; };
+		17E67A73A5B06C932617C312 /* ishihara-38-test-plates-13.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-13.png; sourceTree = "<group>"; };
+		1A5BBB3CEB5F03F78474B57D /* ishihara-38-test-plates-14.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-14.png; sourceTree = "<group>"; };
+		C34E7930316C02B1D3A697F2 /* ishihara-38-test-plates-15.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-15.png; sourceTree = "<group>"; };
+		DB122C23B2E650B787896E1D /* ishihara-38-test-plates-16.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-16.png; sourceTree = "<group>"; };
+		FF086663390277B2C6B20C36 /* ishihara-38-test-plates-17.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-17.png; sourceTree = "<group>"; };
+		5DA207334FE3F69FF6A01811 /* ishihara-38-test-plates-18.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-18.png; sourceTree = "<group>"; };
+		F55150DE8D9D6EE514949763 /* ishihara-38-test-plates-19.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-19.png; sourceTree = "<group>"; };
+		3010964EB181DC92E858095A /* ishihara-38-test-plates-20.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-20.png; sourceTree = "<group>"; };
+		404F04D4424DE0711EFD1D1C /* ishihara-38-test-plates-21.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-21.png; sourceTree = "<group>"; };
+		24ACE5D703A5769EAEDDEF82 /* ishihara-38-test-plates-22.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-22.png; sourceTree = "<group>"; };
+		83259A9C16F992E4A7AEB616 /* ishihara-38-test-plates-23.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-23.png; sourceTree = "<group>"; };
+		745BA5FA9A4AFB225CE633BA /* ishihara-38-test-plates-24.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-24.png; sourceTree = "<group>"; };
+		A4CA1F0090F2F72166627DCD /* ishihara-38-test-plates-25.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-25.png; sourceTree = "<group>"; };
+		D235A43755EB1B623D0F6BA2 /* ishihara-38-test-plates-26.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-26.png; sourceTree = "<group>"; };
+		04CBFD8EA51D9EDE35EE448C /* ishihara-38-test-plates-27.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-27.png; sourceTree = "<group>"; };
+		3C8797D85FA83E76F54334B8 /* ishihara-38-test-plates-28.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-28.png; sourceTree = "<group>"; };
+		B2B8989EE5CBEE2499CF20F3 /* ishihara-38-test-plates-29.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-29.png; sourceTree = "<group>"; };
+		170D6596F74E0370F5B80004 /* ishihara-38-test-plates-30.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-30.png; sourceTree = "<group>"; };
+		1343603B6816CA386D29CA99 /* ishihara-38-test-plates-31.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-31.png; sourceTree = "<group>"; };
+		52CF96B101578B0385E208CD /* ishihara-38-test-plates-32.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-32.png; sourceTree = "<group>"; };
+		4C283FE5FACC1443EAD28244 /* ishihara-38-test-plates-33.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-33.png; sourceTree = "<group>"; };
+		8565A58EE3F09619C3056553 /* ishihara-38-test-plates-34.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-34.png; sourceTree = "<group>"; };
+		8DAD9EB7718BE40FD2732DD6 /* ishihara-38-test-plates-35.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-35.png; sourceTree = "<group>"; };
+		864FC349F023096316385558 /* ishihara-38-test-plates-36.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-36.png; sourceTree = "<group>"; };
+		5D334518B511CC605B999C78 /* ishihara-38-test-plates-37.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-37.png; sourceTree = "<group>"; };
+		7F166952BEFDAD3B8B1DCAE8 /* ishihara-38-test-plates-38.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-38.png; sourceTree = "<group>"; };
+		CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		74C9261470E3CB3D0F046F95 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (
+				DAFCF0F5A662795923DE1320 /* SeMangBeiTu */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DAFCF0F5A662795923DE1320 /* SeMangBeiTu */ = {
+			isa = PBXGroup;
+			children = (
+				B0533500476E5395A5108EA2 /* SeMangBeiTuApp.swift */,
+				BE1CD5EAD37EE7672BF0382E /* ContentView.swift */,
+				9C6366EA1CF9A48A69DCF98A /* PlateData.swift */,
+				65FA1579F6AB174F608165B2 /* StudyView.swift */,
+				EA43FD5C72DE629B171FEF07 /* QuizView.swift */,
+				AD178E09B7510881B00B374B /* CheatSheetView.swift */,
+				FCFAA18A2880F59035C76E0F /* AnimalView.swift */,
+				F6BE81992B7FF77FA517AABC /* ishihara-38-test-plates-1.png */,
+				45970D6C75743A69C9B27830 /* ishihara-38-test-plates-2.png */,
+				82AA1491B5B68064A9E4CF99 /* ishihara-38-test-plates-3.png */,
+				EC0C9A7B81269281E635EA82 /* ishihara-38-test-plates-4.png */,
+				1A774061C1E94E162AAD86D5 /* ishihara-38-test-plates-5.png */,
+				3DEBC204E16E7046C443BE75 /* ishihara-38-test-plates-6.png */,
+				A887A8AA0D7FC8EF4AA1F0D6 /* ishihara-38-test-plates-7.png */,
+				2388D47CED0D04799F197FDB /* ishihara-38-test-plates-8.png */,
+				3249EBC859A5DB7E2612B966 /* ishihara-38-test-plates-9.png */,
+				8A7FE2E1C44D80FEC8BF558B /* ishihara-38-test-plates-10.png */,
+				E5038D1D1F590662B61324F5 /* ishihara-38-test-plates-11.png */,
+				A405012AFB619673A3AF8700 /* ishihara-38-test-plates-12.png */,
+				17E67A73A5B06C932617C312 /* ishihara-38-test-plates-13.png */,
+				1A5BBB3CEB5F03F78474B57D /* ishihara-38-test-plates-14.png */,
+				C34E7930316C02B1D3A697F2 /* ishihara-38-test-plates-15.png */,
+				DB122C23B2E650B787896E1D /* ishihara-38-test-plates-16.png */,
+				FF086663390277B2C6B20C36 /* ishihara-38-test-plates-17.png */,
+				5DA207334FE3F69FF6A01811 /* ishihara-38-test-plates-18.png */,
+				F55150DE8D9D6EE514949763 /* ishihara-38-test-plates-19.png */,
+				3010964EB181DC92E858095A /* ishihara-38-test-plates-20.png */,
+				404F04D4424DE0711EFD1D1C /* ishihara-38-test-plates-21.png */,
+				24ACE5D703A5769EAEDDEF82 /* ishihara-38-test-plates-22.png */,
+				83259A9C16F992E4A7AEB616 /* ishihara-38-test-plates-23.png */,
+				745BA5FA9A4AFB225CE633BA /* ishihara-38-test-plates-24.png */,
+				A4CA1F0090F2F72166627DCD /* ishihara-38-test-plates-25.png */,
+				D235A43755EB1B623D0F6BA2 /* ishihara-38-test-plates-26.png */,
+				04CBFD8EA51D9EDE35EE448C /* ishihara-38-test-plates-27.png */,
+				3C8797D85FA83E76F54334B8 /* ishihara-38-test-plates-28.png */,
+				B2B8989EE5CBEE2499CF20F3 /* ishihara-38-test-plates-29.png */,
+				170D6596F74E0370F5B80004 /* ishihara-38-test-plates-30.png */,
+				1343603B6816CA386D29CA99 /* ishihara-38-test-plates-31.png */,
+				52CF96B101578B0385E208CD /* ishihara-38-test-plates-32.png */,
+				4C283FE5FACC1443EAD28244 /* ishihara-38-test-plates-33.png */,
+				8565A58EE3F09619C3056553 /* ishihara-38-test-plates-34.png */,
+				8DAD9EB7718BE40FD2732DD6 /* ishihara-38-test-plates-35.png */,
+				864FC349F023096316385558 /* ishihara-38-test-plates-36.png */,
+				5D334518B511CC605B999C78 /* ishihara-38-test-plates-37.png */,
+				7F166952BEFDAD3B8B1DCAE8 /* ishihara-38-test-plates-38.png */,
+				CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */,
+			);
+			path = SeMangBeiTu;
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6B15F9A3670966B625E9640D /* SeMangBeiTu.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CEC01F49D440CC5CC419C360 /* SeMangBeiTu */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D28A2B497FA98060CD1B56AC /* Build configuration list for PBXNativeTarget "SeMangBeiTu" */;
+			buildPhases = (
+				81C1D4328F400F59CB8F0098 /* Sources */,
+				74C9261470E3CB3D0F046F95 /* Frameworks */,
+				6840CEB9E8C4B9BFE71B36EB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SeMangBeiTu;
+			productName = SeMangBeiTu;
+			productReference = 6B15F9A3670966B625E9640D /* SeMangBeiTu.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					CEC01F49D440CC5CC419C360 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "SeMangBeiTu" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CEC01F49D440CC5CC419C360 /* SeMangBeiTu */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6840CEB9E8C4B9BFE71B36EB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				029139BE1FF77209C7C4B2C7 /* ishihara-38-test-plates-1.png in Resources */,
+				41DE79ECA5626B3BB658B378 /* ishihara-38-test-plates-2.png in Resources */,
+				9CCEF49F977B4E6BE42A8053 /* ishihara-38-test-plates-3.png in Resources */,
+				006F053338C2D3240117B640 /* ishihara-38-test-plates-4.png in Resources */,
+				78996F2946707D76CABC93AC /* ishihara-38-test-plates-5.png in Resources */,
+				ACE36DA9B7C2D414C5FEFC9D /* ishihara-38-test-plates-6.png in Resources */,
+				5A28075FDA6D6795CC9118B8 /* ishihara-38-test-plates-7.png in Resources */,
+				B0D4089D391BB4A4BB86BE09 /* ishihara-38-test-plates-8.png in Resources */,
+				9A4B9D202B888341C76C9511 /* ishihara-38-test-plates-9.png in Resources */,
+				12E2D41ADBC5FACD99B3A765 /* ishihara-38-test-plates-10.png in Resources */,
+				392C6C57F0023F039B6F243D /* ishihara-38-test-plates-11.png in Resources */,
+				68AC126B409D7B946D7AA18B /* ishihara-38-test-plates-12.png in Resources */,
+				B0E38C848BB2F69544A27C37 /* ishihara-38-test-plates-13.png in Resources */,
+				5153EEA72F432646964510E6 /* ishihara-38-test-plates-14.png in Resources */,
+				59E3FD9E064A899E60F024CF /* ishihara-38-test-plates-15.png in Resources */,
+				C8CAA956D2C04CAEE3A08DC6 /* ishihara-38-test-plates-16.png in Resources */,
+				C50B4305E2DAB66D6609A9A5 /* ishihara-38-test-plates-17.png in Resources */,
+				D1CB43C57F6515122AD7DA93 /* ishihara-38-test-plates-18.png in Resources */,
+				A75046602946952FFE5ABACB /* ishihara-38-test-plates-19.png in Resources */,
+				4A9E65EA907F0E5595C05D51 /* ishihara-38-test-plates-20.png in Resources */,
+				1356BE5B26081F5356F16BC5 /* ishihara-38-test-plates-21.png in Resources */,
+				2D7FEF373CAFF60D28FF8863 /* ishihara-38-test-plates-22.png in Resources */,
+				05C860AF0894B3399E2FE424 /* ishihara-38-test-plates-23.png in Resources */,
+				0CEC000681954C6619A819F9 /* ishihara-38-test-plates-24.png in Resources */,
+				2612BAC9055B14D86DF4C0F2 /* ishihara-38-test-plates-25.png in Resources */,
+				B18E7B9C8679ADB53CF0B652 /* ishihara-38-test-plates-26.png in Resources */,
+				AEEE63A42F2C0D561A6E9279 /* ishihara-38-test-plates-27.png in Resources */,
+				6189D4272BD538F4A0F15134 /* ishihara-38-test-plates-28.png in Resources */,
+				12AD3BAD4F9F372BEADFE0CF /* ishihara-38-test-plates-29.png in Resources */,
+				643E9B6ADB2C25EFDFEBDA0D /* ishihara-38-test-plates-30.png in Resources */,
+				449564AF7EC71B3C09B09615 /* ishihara-38-test-plates-31.png in Resources */,
+				3B7F01AD17FC5853D2B50A64 /* ishihara-38-test-plates-32.png in Resources */,
+				52CF48846F190132D520CF33 /* ishihara-38-test-plates-33.png in Resources */,
+				ED3BCD52A0C659661D4A8F21 /* ishihara-38-test-plates-34.png in Resources */,
+				FEC5F3B7C00C7559F5792867 /* ishihara-38-test-plates-35.png in Resources */,
+				A04EB5BB8BDEEB5ACDAC5EF6 /* ishihara-38-test-plates-36.png in Resources */,
+				1A4A8236AD03F03B8D5C9C7E /* ishihara-38-test-plates-37.png in Resources */,
+				6F6FAC3AF1C55E3991EE0360 /* ishihara-38-test-plates-38.png in Resources */,
+				BCDEA934D2501353B4C4CE9F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		81C1D4328F400F59CB8F0098 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88874D30A27A4AED9CC7C747 /* SeMangBeiTuApp.swift in Sources */,
+				35C129236A0067C788545EC9 /* ContentView.swift in Sources */,
+				FD841DF1C8D6733DBADB3A38 /* PlateData.swift in Sources */,
+				927ADCC47FD18B64BA91734E /* StudyView.swift in Sources */,
+				F10BAE8330878D8FCFED3230 /* QuizView.swift in Sources */,
+				75E073C3252BEDDF1E2AF405 /* CheatSheetView.swift in Sources */,
+				11D6F2E891C82F6167F0FD99 /* AnimalView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		855D4B0C75ECD556474FD8F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFS_TEST = en;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4E74312DBBD620AE1CB5D771 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFS_TEST = en;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = ;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				ENABLE_NS_ASSERTIONS = NO;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		112DB64EE5DD2663C7F9CA6C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGNING_ALLOWED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = ("UIInterfaceOrientationPortrait", "UIInterfaceOrientationPortraitUpsideDown", "UIInterfaceOrientationLandscapeLeft", "UIInterfaceOrientationLandscapeRight");
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = ("UIInterfaceOrientationPortrait", "UIInterfaceOrientationLandscapeLeft", "UIInterfaceOrientationLandscapeRight");
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.muse.se-mang-bei-tu;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1DD7FB0A527F4C0E67C68D57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGNING_ALLOWED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = ("UIInterfaceOrientationPortrait", "UIInterfaceOrientationPortraitUpsideDown", "UIInterfaceOrientationLandscapeLeft", "UIInterfaceOrientationLandscapeRight");
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = ("UIInterfaceOrientationPortrait", "UIInterfaceOrientationLandscapeLeft", "UIInterfaceOrientationLandscapeRight");
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.muse.se-mang-bei-tu;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "SeMangBeiTu" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				855D4B0C75ECD556474FD8F5 /* Debug */,
+				4E74312DBBD620AE1CB5D771 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D28A2B497FA98060CD1B56AC /* Build configuration list for PBXNativeTarget "SeMangBeiTu" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				112DB64EE5DD2663C7F9CA6C /* Debug */,
+				1DD7FB0A527F4C0E67C68D57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
