@@ -52,6 +52,64 @@
 		A04EB5BB8BDEEB5ACDAC5EF6 /* ishihara-38-test-plates-36.png in Resources */ = {isa = PBXBuildFile; fileRef = 864FC349F023096316385558 /* ishihara-38-test-plates-36.png */; };
 		1A4A8236AD03F03B8D5C9C7E /* ishihara-38-test-plates-37.png in Resources */ = {isa = PBXBuildFile; fileRef = 5D334518B511CC605B999C78 /* ishihara-38-test-plates-37.png */; };
 		6F6FAC3AF1C55E3991EE0360 /* ishihara-38-test-plates-38.png in Resources */ = {isa = PBXBuildFile; fileRef = 7F166952BEFDAD3B8B1DCAE8 /* ishihara-38-test-plates-38.png */; };
+		3B1F6B2469B86E8146E2C188 /* answer-1.png in Resources */ = {isa = PBXBuildFile; fileRef = C2CC4A9CAC65AE366472506A /* answer-1.png */; };
+		22573797E4CDE46FA46E5404 /* answer-2.png in Resources */ = {isa = PBXBuildFile; fileRef = 345BF02C4D7536974B1E0D81 /* answer-2.png */; };
+		B46D72F7BAA124F5E271546F /* answer-3.png in Resources */ = {isa = PBXBuildFile; fileRef = 03BB44A12CD531F1CE9951D9 /* answer-3.png */; };
+		C010E4C569DBBB620F576EF8 /* answer-4.png in Resources */ = {isa = PBXBuildFile; fileRef = 3DF16EDEBBC7748A877EA6C3 /* answer-4.png */; };
+		3D6CB0C3CCA8E697722841E7 /* answer-5.png in Resources */ = {isa = PBXBuildFile; fileRef = 8800FBD8C930C8CBF4AABA1B /* answer-5.png */; };
+		E3C93E96DDB7A0FB45E678D0 /* answer-6.png in Resources */ = {isa = PBXBuildFile; fileRef = 6276EB89B2A6D2A1D694B8FE /* answer-6.png */; };
+		079112D4AB44CBE47FAD6669 /* answer-7.png in Resources */ = {isa = PBXBuildFile; fileRef = 55822400256CDFCEA12CBCD6 /* answer-7.png */; };
+		9320D40C5082C52A6309BB27 /* answer-8.png in Resources */ = {isa = PBXBuildFile; fileRef = E04B9BD0AE117B3049A595CE /* answer-8.png */; };
+		07B3AA1691366808867EE5F2 /* answer-9.png in Resources */ = {isa = PBXBuildFile; fileRef = A38025812DE5B27FE61E5B21 /* answer-9.png */; };
+		A3664F2F25C939F52F8B6500 /* answer-10.png in Resources */ = {isa = PBXBuildFile; fileRef = BB69E40447BA27FFA263CE58 /* answer-10.png */; };
+		B3A1D8B0E7A746F5154BC110 /* answer-11.png in Resources */ = {isa = PBXBuildFile; fileRef = 6331E409E35A8E9DBA7B4F14 /* answer-11.png */; };
+		EC00D4B2F2F8622A82C589E7 /* answer-12.png in Resources */ = {isa = PBXBuildFile; fileRef = 993E2927C2BC5277BF89EF42 /* answer-12.png */; };
+		8A46EA21382203338E6D0142 /* answer-13.png in Resources */ = {isa = PBXBuildFile; fileRef = FC944FE57506DCCB9D96413C /* answer-13.png */; };
+		F77A9F520F12B1CC8E3C98E0 /* answer-14.png in Resources */ = {isa = PBXBuildFile; fileRef = 65C4816564D26934A5F58F2A /* answer-14.png */; };
+		4E7114BF199B1AAF9BDCA54F /* answer-15.png in Resources */ = {isa = PBXBuildFile; fileRef = CF9B87CF41F229C6B6A9C22D /* answer-15.png */; };
+		C7269F4EAA7E55DEB8668EC6 /* answer-16.png in Resources */ = {isa = PBXBuildFile; fileRef = CDF6A1058679F4BE43344470 /* answer-16.png */; };
+		2D6BA7E2457D61AC798B3352 /* answer-17.png in Resources */ = {isa = PBXBuildFile; fileRef = 35E4DF33592478D5466C36AC /* answer-17.png */; };
+		9436F1E9F56FC366E0CE309E /* answer-18.png in Resources */ = {isa = PBXBuildFile; fileRef = D434D6B23840C9C3B75548A2 /* answer-18.png */; };
+		64803648A3718BB9AA3EA128 /* answer-19.png in Resources */ = {isa = PBXBuildFile; fileRef = 6238F8FAB330C8359719876B /* answer-19.png */; };
+		2407AF0107E9F8168E7BE946 /* answer-20.png in Resources */ = {isa = PBXBuildFile; fileRef = BEE3BB7AA452575A17D33B40 /* answer-20.png */; };
+		7EE2F83564FAC45436A93611 /* answer-21.png in Resources */ = {isa = PBXBuildFile; fileRef = D7876300326AD2F4A5540BB3 /* answer-21.png */; };
+		B3EB7221B5A561E391EDBD01 /* answer-22.png in Resources */ = {isa = PBXBuildFile; fileRef = CB144A3C45EEDC6C8E67721B /* answer-22.png */; };
+		66D88C48C24A6D1C5E94DD7C /* answer-23.png in Resources */ = {isa = PBXBuildFile; fileRef = 53808E7EB6FA9D5085D268D8 /* answer-23.png */; };
+		9BBC64AE0076FB91DE1DB329 /* answer-24.png in Resources */ = {isa = PBXBuildFile; fileRef = F417178726A0EB2496DEF9C7 /* answer-24.png */; };
+		A412B9C35FAD07E63DB2FFAC /* answer-25.png in Resources */ = {isa = PBXBuildFile; fileRef = 105BF5E3E3CCAAE1AF70F3A0 /* answer-25.png */; };
+		4B7930F93971A09EA1625186 /* answer-26.png in Resources */ = {isa = PBXBuildFile; fileRef = 54760C4742C7B4816F0C4057 /* answer-26.png */; };
+		ECFD28E3B1EFEB328CD66EFF /* answer-27.png in Resources */ = {isa = PBXBuildFile; fileRef = 6330257167559697C2E3FAFB /* answer-27.png */; };
+		5CE9461D3AAFB4D8D2A7656F /* answer-28.png in Resources */ = {isa = PBXBuildFile; fileRef = 791D4ED94891E9C5873B85F6 /* answer-28.png */; };
+		BDA082B05456CF5208E78551 /* answer-29.png in Resources */ = {isa = PBXBuildFile; fileRef = 793B45BC1E751DFAE9B7E4AB /* answer-29.png */; };
+		BAD5B88AF9C4074582565C9C /* answer-30.png in Resources */ = {isa = PBXBuildFile; fileRef = E0AB57FBD8DA4B6DCEE72611 /* answer-30.png */; };
+		7A65F53D91C594FB4077695C /* answer-31.png in Resources */ = {isa = PBXBuildFile; fileRef = 0D4BC521100AFD7A873966DA /* answer-31.png */; };
+		2E7BCD8AB18749B776E59A39 /* answer-32.png in Resources */ = {isa = PBXBuildFile; fileRef = 9E82230CD8E433B17ABEBE7C /* answer-32.png */; };
+		BA6A82AA69D9A23D35238815 /* answer-33.png in Resources */ = {isa = PBXBuildFile; fileRef = 881C348CFC36C486CCE4408D /* answer-33.png */; };
+		5F8300F374BD41D3B56FF0B2 /* answer-34.png in Resources */ = {isa = PBXBuildFile; fileRef = E8DB4FDD74D911A47381C67A /* answer-34.png */; };
+		E3C2A51D201E7BFADABBE7C2 /* answer-35.png in Resources */ = {isa = PBXBuildFile; fileRef = 482C1E3DE79825236D1430DD /* answer-35.png */; };
+		3267646D8F4600BAD39DAE65 /* answer-36.png in Resources */ = {isa = PBXBuildFile; fileRef = 7F23BA72B9ACFAC4C86740E3 /* answer-36.png */; };
+		FA15D5CCB05CCED4E24A887D /* answer-37.png in Resources */ = {isa = PBXBuildFile; fileRef = 4451794A581C17700C3A8373 /* answer-37.png */; };
+		F47437EA48AA8B7E13F71CAA /* answer-38.png in Resources */ = {isa = PBXBuildFile; fileRef = 623831951E18367D6394559B /* answer-38.png */; };
+		30782B2EA6E6921444131A13 /* animal-1.png in Resources */ = {isa = PBXBuildFile; fileRef = 61D8A1D1FA5E0928E3827FEE /* animal-1.png */; };
+		CA7193EAC3B15810C0E2D105 /* animal-2.png in Resources */ = {isa = PBXBuildFile; fileRef = 052BA239D851AA32429C1D4E /* animal-2.png */; };
+		964000FC86B6EB527FC4C590 /* animal-3.png in Resources */ = {isa = PBXBuildFile; fileRef = 5E429535D159FACD67D20EB9 /* animal-3.png */; };
+		26FF27840A4037D03827DE6A /* animal-4.png in Resources */ = {isa = PBXBuildFile; fileRef = C6A193014300CDAE0A8F7A1D /* animal-4.png */; };
+		583A79EFEC0CC9BC2518CD96 /* animal-5.png in Resources */ = {isa = PBXBuildFile; fileRef = 3D862B38B81FFE1DECCA64E9 /* animal-5.png */; };
+		35E78B262433CFDE83510132 /* animal-6.png in Resources */ = {isa = PBXBuildFile; fileRef = 58CEB54C3CDAC7962F4F52B3 /* animal-6.png */; };
+		5E94E1C7E2F60D89E74DDB94 /* animal-7.png in Resources */ = {isa = PBXBuildFile; fileRef = 764E6DD945F036CEC1AB3D74 /* animal-7.png */; };
+		56A3FFB7D0C98459E915FAB5 /* animal-8.png in Resources */ = {isa = PBXBuildFile; fileRef = D4D81DA6B75A259953FAE550 /* animal-8.png */; };
+		653FC807BABA5809DF71922F /* animal-9.png in Resources */ = {isa = PBXBuildFile; fileRef = B180E2016C2F7A76B901272D /* animal-9.png */; };
+		0889CD77C877E74988BEF676 /* animal-10.png in Resources */ = {isa = PBXBuildFile; fileRef = B1F69A675ACBF754A38E4FC6 /* animal-10.png */; };
+		DF78505A512145A49A403E0F /* animal-answer-1.png in Resources */ = {isa = PBXBuildFile; fileRef = 37E6F4393BE0137D047BEE34 /* animal-answer-1.png */; };
+		0BE578DFEBE4377017AC5102 /* animal-answer-2.png in Resources */ = {isa = PBXBuildFile; fileRef = EFA39427501A2160AB5CFC51 /* animal-answer-2.png */; };
+		B36D5B31FDC1F1F921265547 /* animal-answer-3.png in Resources */ = {isa = PBXBuildFile; fileRef = 95B405C61CEBC79BA0D000A6 /* animal-answer-3.png */; };
+		915EB2E1BDA1DCD4D107F9D3 /* animal-answer-4.png in Resources */ = {isa = PBXBuildFile; fileRef = 173204B8B8070123E14BFDC3 /* animal-answer-4.png */; };
+		C2D64E5786EFB2EC706CA784 /* animal-answer-5.png in Resources */ = {isa = PBXBuildFile; fileRef = AF8717FE2F4EC96A0B944958 /* animal-answer-5.png */; };
+		70132BAD58134BCAA0393BBD /* animal-answer-6.png in Resources */ = {isa = PBXBuildFile; fileRef = 81D55AE07DDE22597DBC6449 /* animal-answer-6.png */; };
+		DC3BAAA37DBC7BFBD2FD68A3 /* animal-answer-7.png in Resources */ = {isa = PBXBuildFile; fileRef = C6BF3CE3E30A1EF94D82FE7E /* animal-answer-7.png */; };
+		3D4C57FEF33000CD99C220CF /* animal-answer-8.png in Resources */ = {isa = PBXBuildFile; fileRef = 0CDB601DB0A6DD9D5F84620D /* animal-answer-8.png */; };
+		3ED723C998D6CA004A701EFD /* animal-answer-9.png in Resources */ = {isa = PBXBuildFile; fileRef = 6DA0A40D540A7254EAE29EDD /* animal-answer-9.png */; };
+		00D4152A24E1949316C7F3C3 /* animal-answer-10.png in Resources */ = {isa = PBXBuildFile; fileRef = 169F502DD2B508165F7A0074 /* animal-answer-10.png */; };
 		BCDEA934D2501353B4C4CE9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
@@ -102,6 +160,64 @@
 		864FC349F023096316385558 /* ishihara-38-test-plates-36.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-36.png; sourceTree = "<group>"; };
 		5D334518B511CC605B999C78 /* ishihara-38-test-plates-37.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-37.png; sourceTree = "<group>"; };
 		7F166952BEFDAD3B8B1DCAE8 /* ishihara-38-test-plates-38.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ishihara-38-test-plates-38.png; sourceTree = "<group>"; };
+		C2CC4A9CAC65AE366472506A /* answer-1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-1.png; sourceTree = "<group>"; };
+		345BF02C4D7536974B1E0D81 /* answer-2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-2.png; sourceTree = "<group>"; };
+		03BB44A12CD531F1CE9951D9 /* answer-3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-3.png; sourceTree = "<group>"; };
+		3DF16EDEBBC7748A877EA6C3 /* answer-4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-4.png; sourceTree = "<group>"; };
+		8800FBD8C930C8CBF4AABA1B /* answer-5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-5.png; sourceTree = "<group>"; };
+		6276EB89B2A6D2A1D694B8FE /* answer-6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-6.png; sourceTree = "<group>"; };
+		55822400256CDFCEA12CBCD6 /* answer-7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-7.png; sourceTree = "<group>"; };
+		E04B9BD0AE117B3049A595CE /* answer-8.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-8.png; sourceTree = "<group>"; };
+		A38025812DE5B27FE61E5B21 /* answer-9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-9.png; sourceTree = "<group>"; };
+		BB69E40447BA27FFA263CE58 /* answer-10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-10.png; sourceTree = "<group>"; };
+		6331E409E35A8E9DBA7B4F14 /* answer-11.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-11.png; sourceTree = "<group>"; };
+		993E2927C2BC5277BF89EF42 /* answer-12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-12.png; sourceTree = "<group>"; };
+		FC944FE57506DCCB9D96413C /* answer-13.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-13.png; sourceTree = "<group>"; };
+		65C4816564D26934A5F58F2A /* answer-14.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-14.png; sourceTree = "<group>"; };
+		CF9B87CF41F229C6B6A9C22D /* answer-15.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-15.png; sourceTree = "<group>"; };
+		CDF6A1058679F4BE43344470 /* answer-16.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-16.png; sourceTree = "<group>"; };
+		35E4DF33592478D5466C36AC /* answer-17.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-17.png; sourceTree = "<group>"; };
+		D434D6B23840C9C3B75548A2 /* answer-18.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-18.png; sourceTree = "<group>"; };
+		6238F8FAB330C8359719876B /* answer-19.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-19.png; sourceTree = "<group>"; };
+		BEE3BB7AA452575A17D33B40 /* answer-20.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-20.png; sourceTree = "<group>"; };
+		D7876300326AD2F4A5540BB3 /* answer-21.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-21.png; sourceTree = "<group>"; };
+		CB144A3C45EEDC6C8E67721B /* answer-22.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-22.png; sourceTree = "<group>"; };
+		53808E7EB6FA9D5085D268D8 /* answer-23.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-23.png; sourceTree = "<group>"; };
+		F417178726A0EB2496DEF9C7 /* answer-24.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-24.png; sourceTree = "<group>"; };
+		105BF5E3E3CCAAE1AF70F3A0 /* answer-25.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-25.png; sourceTree = "<group>"; };
+		54760C4742C7B4816F0C4057 /* answer-26.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-26.png; sourceTree = "<group>"; };
+		6330257167559697C2E3FAFB /* answer-27.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-27.png; sourceTree = "<group>"; };
+		791D4ED94891E9C5873B85F6 /* answer-28.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-28.png; sourceTree = "<group>"; };
+		793B45BC1E751DFAE9B7E4AB /* answer-29.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-29.png; sourceTree = "<group>"; };
+		E0AB57FBD8DA4B6DCEE72611 /* answer-30.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-30.png; sourceTree = "<group>"; };
+		0D4BC521100AFD7A873966DA /* answer-31.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-31.png; sourceTree = "<group>"; };
+		9E82230CD8E433B17ABEBE7C /* answer-32.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-32.png; sourceTree = "<group>"; };
+		881C348CFC36C486CCE4408D /* answer-33.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-33.png; sourceTree = "<group>"; };
+		E8DB4FDD74D911A47381C67A /* answer-34.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-34.png; sourceTree = "<group>"; };
+		482C1E3DE79825236D1430DD /* answer-35.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-35.png; sourceTree = "<group>"; };
+		7F23BA72B9ACFAC4C86740E3 /* answer-36.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-36.png; sourceTree = "<group>"; };
+		4451794A581C17700C3A8373 /* answer-37.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-37.png; sourceTree = "<group>"; };
+		623831951E18367D6394559B /* answer-38.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = answer-38.png; sourceTree = "<group>"; };
+		61D8A1D1FA5E0928E3827FEE /* animal-1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-1.png; sourceTree = "<group>"; };
+		052BA239D851AA32429C1D4E /* animal-2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-2.png; sourceTree = "<group>"; };
+		5E429535D159FACD67D20EB9 /* animal-3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-3.png; sourceTree = "<group>"; };
+		C6A193014300CDAE0A8F7A1D /* animal-4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-4.png; sourceTree = "<group>"; };
+		3D862B38B81FFE1DECCA64E9 /* animal-5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-5.png; sourceTree = "<group>"; };
+		58CEB54C3CDAC7962F4F52B3 /* animal-6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-6.png; sourceTree = "<group>"; };
+		764E6DD945F036CEC1AB3D74 /* animal-7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-7.png; sourceTree = "<group>"; };
+		D4D81DA6B75A259953FAE550 /* animal-8.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-8.png; sourceTree = "<group>"; };
+		B180E2016C2F7A76B901272D /* animal-9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-9.png; sourceTree = "<group>"; };
+		B1F69A675ACBF754A38E4FC6 /* animal-10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-10.png; sourceTree = "<group>"; };
+		37E6F4393BE0137D047BEE34 /* animal-answer-1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-answer-1.png; sourceTree = "<group>"; };
+		EFA39427501A2160AB5CFC51 /* animal-answer-2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-answer-2.png; sourceTree = "<group>"; };
+		95B405C61CEBC79BA0D000A6 /* animal-answer-3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-answer-3.png; sourceTree = "<group>"; };
+		173204B8B8070123E14BFDC3 /* animal-answer-4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-answer-4.png; sourceTree = "<group>"; };
+		AF8717FE2F4EC96A0B944958 /* animal-answer-5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-answer-5.png; sourceTree = "<group>"; };
+		81D55AE07DDE22597DBC6449 /* animal-answer-6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-answer-6.png; sourceTree = "<group>"; };
+		C6BF3CE3E30A1EF94D82FE7E /* animal-answer-7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-answer-7.png; sourceTree = "<group>"; };
+		0CDB601DB0A6DD9D5F84620D /* animal-answer-8.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-answer-8.png; sourceTree = "<group>"; };
+		6DA0A40D540A7254EAE29EDD /* animal-answer-9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-answer-9.png; sourceTree = "<group>"; };
+		169F502DD2B508165F7A0074 /* animal-answer-10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = animal-answer-10.png; sourceTree = "<group>"; };
 		CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -172,6 +288,64 @@
 				864FC349F023096316385558 /* ishihara-38-test-plates-36.png */,
 				5D334518B511CC605B999C78 /* ishihara-38-test-plates-37.png */,
 				7F166952BEFDAD3B8B1DCAE8 /* ishihara-38-test-plates-38.png */,
+				C2CC4A9CAC65AE366472506A /* answer-1.png */,
+				345BF02C4D7536974B1E0D81 /* answer-2.png */,
+				03BB44A12CD531F1CE9951D9 /* answer-3.png */,
+				3DF16EDEBBC7748A877EA6C3 /* answer-4.png */,
+				8800FBD8C930C8CBF4AABA1B /* answer-5.png */,
+				6276EB89B2A6D2A1D694B8FE /* answer-6.png */,
+				55822400256CDFCEA12CBCD6 /* answer-7.png */,
+				E04B9BD0AE117B3049A595CE /* answer-8.png */,
+				A38025812DE5B27FE61E5B21 /* answer-9.png */,
+				BB69E40447BA27FFA263CE58 /* answer-10.png */,
+				6331E409E35A8E9DBA7B4F14 /* answer-11.png */,
+				993E2927C2BC5277BF89EF42 /* answer-12.png */,
+				FC944FE57506DCCB9D96413C /* answer-13.png */,
+				65C4816564D26934A5F58F2A /* answer-14.png */,
+				CF9B87CF41F229C6B6A9C22D /* answer-15.png */,
+				CDF6A1058679F4BE43344470 /* answer-16.png */,
+				35E4DF33592478D5466C36AC /* answer-17.png */,
+				D434D6B23840C9C3B75548A2 /* answer-18.png */,
+				6238F8FAB330C8359719876B /* answer-19.png */,
+				BEE3BB7AA452575A17D33B40 /* answer-20.png */,
+				D7876300326AD2F4A5540BB3 /* answer-21.png */,
+				CB144A3C45EEDC6C8E67721B /* answer-22.png */,
+				53808E7EB6FA9D5085D268D8 /* answer-23.png */,
+				F417178726A0EB2496DEF9C7 /* answer-24.png */,
+				105BF5E3E3CCAAE1AF70F3A0 /* answer-25.png */,
+				54760C4742C7B4816F0C4057 /* answer-26.png */,
+				6330257167559697C2E3FAFB /* answer-27.png */,
+				791D4ED94891E9C5873B85F6 /* answer-28.png */,
+				793B45BC1E751DFAE9B7E4AB /* answer-29.png */,
+				E0AB57FBD8DA4B6DCEE72611 /* answer-30.png */,
+				0D4BC521100AFD7A873966DA /* answer-31.png */,
+				9E82230CD8E433B17ABEBE7C /* answer-32.png */,
+				881C348CFC36C486CCE4408D /* answer-33.png */,
+				E8DB4FDD74D911A47381C67A /* answer-34.png */,
+				482C1E3DE79825236D1430DD /* answer-35.png */,
+				7F23BA72B9ACFAC4C86740E3 /* answer-36.png */,
+				4451794A581C17700C3A8373 /* answer-37.png */,
+				623831951E18367D6394559B /* answer-38.png */,
+				61D8A1D1FA5E0928E3827FEE /* animal-1.png */,
+				052BA239D851AA32429C1D4E /* animal-2.png */,
+				5E429535D159FACD67D20EB9 /* animal-3.png */,
+				C6A193014300CDAE0A8F7A1D /* animal-4.png */,
+				3D862B38B81FFE1DECCA64E9 /* animal-5.png */,
+				58CEB54C3CDAC7962F4F52B3 /* animal-6.png */,
+				764E6DD945F036CEC1AB3D74 /* animal-7.png */,
+				D4D81DA6B75A259953FAE550 /* animal-8.png */,
+				B180E2016C2F7A76B901272D /* animal-9.png */,
+				B1F69A675ACBF754A38E4FC6 /* animal-10.png */,
+				37E6F4393BE0137D047BEE34 /* animal-answer-1.png */,
+				EFA39427501A2160AB5CFC51 /* animal-answer-2.png */,
+				95B405C61CEBC79BA0D000A6 /* animal-answer-3.png */,
+				173204B8B8070123E14BFDC3 /* animal-answer-4.png */,
+				AF8717FE2F4EC96A0B944958 /* animal-answer-5.png */,
+				81D55AE07DDE22597DBC6449 /* animal-answer-6.png */,
+				C6BF3CE3E30A1EF94D82FE7E /* animal-answer-7.png */,
+				0CDB601DB0A6DD9D5F84620D /* animal-answer-8.png */,
+				6DA0A40D540A7254EAE29EDD /* animal-answer-9.png */,
+				169F502DD2B508165F7A0074 /* animal-answer-10.png */,
 				CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */,
 			);
 			path = SeMangBeiTu;
@@ -281,6 +455,64 @@
 				A04EB5BB8BDEEB5ACDAC5EF6 /* ishihara-38-test-plates-36.png in Resources */,
 				1A4A8236AD03F03B8D5C9C7E /* ishihara-38-test-plates-37.png in Resources */,
 				6F6FAC3AF1C55E3991EE0360 /* ishihara-38-test-plates-38.png in Resources */,
+				3B1F6B2469B86E8146E2C188 /* answer-1.png in Resources */,
+				22573797E4CDE46FA46E5404 /* answer-2.png in Resources */,
+				B46D72F7BAA124F5E271546F /* answer-3.png in Resources */,
+				C010E4C569DBBB620F576EF8 /* answer-4.png in Resources */,
+				3D6CB0C3CCA8E697722841E7 /* answer-5.png in Resources */,
+				E3C93E96DDB7A0FB45E678D0 /* answer-6.png in Resources */,
+				079112D4AB44CBE47FAD6669 /* answer-7.png in Resources */,
+				9320D40C5082C52A6309BB27 /* answer-8.png in Resources */,
+				07B3AA1691366808867EE5F2 /* answer-9.png in Resources */,
+				A3664F2F25C939F52F8B6500 /* answer-10.png in Resources */,
+				B3A1D8B0E7A746F5154BC110 /* answer-11.png in Resources */,
+				EC00D4B2F2F8622A82C589E7 /* answer-12.png in Resources */,
+				8A46EA21382203338E6D0142 /* answer-13.png in Resources */,
+				F77A9F520F12B1CC8E3C98E0 /* answer-14.png in Resources */,
+				4E7114BF199B1AAF9BDCA54F /* answer-15.png in Resources */,
+				C7269F4EAA7E55DEB8668EC6 /* answer-16.png in Resources */,
+				2D6BA7E2457D61AC798B3352 /* answer-17.png in Resources */,
+				9436F1E9F56FC366E0CE309E /* answer-18.png in Resources */,
+				64803648A3718BB9AA3EA128 /* answer-19.png in Resources */,
+				2407AF0107E9F8168E7BE946 /* answer-20.png in Resources */,
+				7EE2F83564FAC45436A93611 /* answer-21.png in Resources */,
+				B3EB7221B5A561E391EDBD01 /* answer-22.png in Resources */,
+				66D88C48C24A6D1C5E94DD7C /* answer-23.png in Resources */,
+				9BBC64AE0076FB91DE1DB329 /* answer-24.png in Resources */,
+				A412B9C35FAD07E63DB2FFAC /* answer-25.png in Resources */,
+				4B7930F93971A09EA1625186 /* answer-26.png in Resources */,
+				ECFD28E3B1EFEB328CD66EFF /* answer-27.png in Resources */,
+				5CE9461D3AAFB4D8D2A7656F /* answer-28.png in Resources */,
+				BDA082B05456CF5208E78551 /* answer-29.png in Resources */,
+				BAD5B88AF9C4074582565C9C /* answer-30.png in Resources */,
+				7A65F53D91C594FB4077695C /* answer-31.png in Resources */,
+				2E7BCD8AB18749B776E59A39 /* answer-32.png in Resources */,
+				BA6A82AA69D9A23D35238815 /* answer-33.png in Resources */,
+				5F8300F374BD41D3B56FF0B2 /* answer-34.png in Resources */,
+				E3C2A51D201E7BFADABBE7C2 /* answer-35.png in Resources */,
+				3267646D8F4600BAD39DAE65 /* answer-36.png in Resources */,
+				FA15D5CCB05CCED4E24A887D /* answer-37.png in Resources */,
+				F47437EA48AA8B7E13F71CAA /* answer-38.png in Resources */,
+				30782B2EA6E6921444131A13 /* animal-1.png in Resources */,
+				CA7193EAC3B15810C0E2D105 /* animal-2.png in Resources */,
+				964000FC86B6EB527FC4C590 /* animal-3.png in Resources */,
+				26FF27840A4037D03827DE6A /* animal-4.png in Resources */,
+				583A79EFEC0CC9BC2518CD96 /* animal-5.png in Resources */,
+				35E78B262433CFDE83510132 /* animal-6.png in Resources */,
+				5E94E1C7E2F60D89E74DDB94 /* animal-7.png in Resources */,
+				56A3FFB7D0C98459E915FAB5 /* animal-8.png in Resources */,
+				653FC807BABA5809DF71922F /* animal-9.png in Resources */,
+				0889CD77C877E74988BEF676 /* animal-10.png in Resources */,
+				DF78505A512145A49A403E0F /* animal-answer-1.png in Resources */,
+				0BE578DFEBE4377017AC5102 /* animal-answer-2.png in Resources */,
+				B36D5B31FDC1F1F921265547 /* animal-answer-3.png in Resources */,
+				915EB2E1BDA1DCD4D107F9D3 /* animal-answer-4.png in Resources */,
+				C2D64E5786EFB2EC706CA784 /* animal-answer-5.png in Resources */,
+				70132BAD58134BCAA0393BBD /* animal-answer-6.png in Resources */,
+				DC3BAAA37DBC7BFBD2FD68A3 /* animal-answer-7.png in Resources */,
+				3D4C57FEF33000CD99C220CF /* animal-answer-8.png in Resources */,
+				3ED723C998D6CA004A701EFD /* animal-answer-9.png in Resources */,
+				00D4152A24E1949316C7F3C3 /* animal-answer-10.png in Resources */,
 				BCDEA934D2501353B4C4CE9F /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -430,7 +662,7 @@
 				CODE_SIGN_STYLE = Manual;
 				CODE_SIGN_IDENTITY = "";
 				CODE_SIGNING_ALLOWED = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -439,7 +671,7 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = ("UIInterfaceOrientationPortrait", "UIInterfaceOrientationLandscapeLeft", "UIInterfaceOrientationLandscapeRight");
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.muse.se-mang-bei-tu;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
@@ -456,7 +688,7 @@
 				CODE_SIGN_STYLE = Manual;
 				CODE_SIGN_IDENTITY = "";
 				CODE_SIGNING_ALLOWED = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -465,7 +697,7 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = ("UIInterfaceOrientationPortrait", "UIInterfaceOrientationLandscapeLeft", "UIInterfaceOrientationLandscapeRight");
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.muse.se-mang-bei-tu;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;

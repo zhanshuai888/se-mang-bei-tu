@@ -37,7 +37,7 @@ struct QuizView: View {
                             .font(.system(size: 18, weight: .semibold))
                             .padding(.top, 8)
 
-                        Image(plate.imageName)
+                        bundleImage(plate.imageName)
                             .resizable()
                             .scaledToFit()
                             .frame(maxWidth: 340, maxHeight: 340)
@@ -82,6 +82,7 @@ struct QuizView: View {
                     }
                 }
                 .padding(.horizontal, 16)
+                .padding(.bottom, 36)
             }
             .navigationTitle("测验")
             .navigationBarTitleDisplayMode(.inline)

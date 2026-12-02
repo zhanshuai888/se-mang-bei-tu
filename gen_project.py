@@ -22,6 +22,9 @@ swift_files = [
     'AnimalView.swift',
 ]
 image_files = ['ishihara-38-test-plates-%d.png' % n for n in range(1, 39)]
+image_files += ['answer-%d.png' % n for n in range(1, 39)]
+image_files += ['animal-%d.png' % n for n in range(1, 11)]
+image_files += ['animal-answer-%d.png' % n for n in range(1, 11)]
 
 # --- IDs ---
 proj_id = uid('project')
@@ -289,7 +292,7 @@ proj_release['GCC_OPTIMIZATION_LEVEL'] = 's'
 proj_release['MTL_ENABLE_DEBUG_INFO'] = 'NO'
 proj_release['MTL_FAST_MATH'] = 'YES'
 proj_release['ONLY_ACTIVE_ARCH'] = 'NO'
-proj_release['SWIFT_ACTIVE_COMPILATION_CONDITIONS'] = ''
+proj_release['SWIFT_ACTIVE_COMPILATION_CONDITIONS'] = '""'
 proj_release['SWIFT_OPTIMIZATION_LEVEL'] = '"-O"'
 proj_release.pop('GCC_PREPROCESSOR_DEFINITIONS', None)
 proj_release['VALIDATE_PRODUCT'] = 'YES'
@@ -300,7 +303,7 @@ tgt_common = {
     'CODE_SIGN_STYLE': 'Manual',
     'CODE_SIGN_IDENTITY': '""',
     'CODE_SIGNING_ALLOWED': 'NO',
-    'CURRENT_PROJECT_VERSION': '1',
+    'CURRENT_PROJECT_VERSION': '2',
     'GENERATE_INFOPLIST_FILE': 'YES',
     'INFOPLIST_KEY_UIApplicationSceneManifest_Generation': 'YES',
     'INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents': 'YES',
@@ -309,7 +312,7 @@ tgt_common = {
     'INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone': '("UIInterfaceOrientationPortrait", "UIInterfaceOrientationLandscapeLeft", "UIInterfaceOrientationLandscapeRight")',
     'IPHONEOS_DEPLOYMENT_TARGET': '16.0',
     'LD_RUNPATH_SEARCH_PATHS': '("$(inherited)", "@executable_path/Frameworks")',
-    'MARKETING_VERSION': '1.0',
+    'MARKETING_VERSION': '1.1',
     'PRODUCT_BUNDLE_IDENTIFIER': 'com.muse.se-mang-bei-tu',
     'PRODUCT_NAME': '"$(TARGET_NAME)"',
     'SWIFT_EMBED_LIBRARIES_WITH_INSTALL': 'YES',

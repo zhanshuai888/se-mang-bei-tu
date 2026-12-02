@@ -1,10 +1,70 @@
 import Foundation
+import SwiftUI
+
+/// 从 App Bundle 里按文件名加载图片（散装 PNG 不在资产目录里，
+/// SwiftUI 的 Image(名称) 读不到，必须走 Bundle 路径）。
+func bundleUIImage(_ name: String) -> UIImage? {
+    if let p = Bundle.main.path(forResource: name, ofType: "png") {
+        return UIImage(contentsOfFile: p)
+    }
+    return UIImage(named: name)
+}
+
+final class PlateImageCache {
+    static let shared = PlateImageCache()
+    private var cache: [String: UIImage] = [:]
+    func image(_ name: String) -> UIImage? {
+        if let c = cache[name] { return c }
+        let ui = bundleUIImage(name)
+        if let ui { cache[name] = ui }
+        return ui
+    }
+}
+
+func bundleImage(_ name: String) -> Image {
+    if let ui = PlateImageCache.shared.image(name) {
+        return Image(uiImage: ui)
+    }
+    return Image(systemName: "photo")
+}
+
+/// 圆盘图 + 答案层叠加：上层原图随滑块淡出，底层「只剩答案」的图透出来。
+struct RevealPlateView: View {
+    let plateName: String
+    let answerName: String
+    /// 0 = 只看原图，1 = 只剩答案
+    let reveal: Double
+
+    var body: some View {
+        GeometryReader { geo in
+            let side = min(geo.size.width, 340)
+            ZStack {
+                Color.white
+                bundleImage(answerName)
+                    .resizable()
+                    .scaledToFit()
+                bundleImage(plateName)
+                    .resizable()
+                    .scaledToFit()
+                    .opacity(1 - reveal)
+            }
+            .frame(width: side, height: side)
+            .clipShape(RoundedRectangle(cornerRadius: 12))
+            .shadow(radius: 4)
+            .frame(maxWidth: .infinity)
+        }
+        .aspectRatio(1, contentMode: .fit)
+        .frame(maxWidth: 340)
+    }
+}
 
 /// 一张石原测试图
 struct Plate: Identifiable {
     let id: Int
     /// 图片文件名（不含扩展名），对应 Bundle 里的 ishihara-38-test-plates-N.png
     var imageName: String { "ishihara-38-test-plates-\(id)" }
+    /// 答案层图片（只剩答案的点，透明底），对应 answer-N.png
+    var answerImageName: String { "answer-\(id)" }
     /// 正常色觉答案
     let answer: String
     /// 是否为数字题（1-25 号）。26-38 号为描线题，没有数字答案。
@@ -65,3 +125,25 @@ func isQuizCorrect(plate: Plate, input: String) -> Bool {
     }
     return t == plate.answer
 }
+
+/// 一张动物组图
+struct AnimalPlate: Identifiable {
+    let id: Int
+    let code: String
+    let name: String
+    var imageName: String { "animal-\(id)" }
+    var answerImageName: String { "animal-answer-\(id)" }
+}
+
+let animals: [AnimalPlate] = [
+    AnimalPlate(id: 1, code: "俞自萍 C1", name: "燕子"),
+    AnimalPlate(id: 2, code: "俞自萍 C2", name: "蝴蝶"),
+    AnimalPlate(id: 3, code: "俞自萍 C3", name: "鹅"),
+    AnimalPlate(id: 4, code: "俞自萍 C4", name: "狗"),
+    AnimalPlate(id: 5, code: "俞自萍 D1", name: "蜻蜓"),
+    AnimalPlate(id: 6, code: "驾照常见", name: "羚羊"),
+    AnimalPlate(id: 7, code: "驾照常见", name: "马"),
+    AnimalPlate(id: 8, code: "驾照常见", name: "鹿"),
+    AnimalPlate(id: 9, code: "驾照常见", name: "山羊"),
+    AnimalPlate(id: 10, code: "驾照常见", name: "牛"),
+]
