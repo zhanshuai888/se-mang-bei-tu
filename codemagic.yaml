@@ -1,0 +1,33 @@
+workflows:
+  ios-unsigned-ipa:
+    name: Build unsigned IPA
+    max_build_duration: 30
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+    scripts:
+      - name: Show Xcode version
+        script: |
+          xcodebuild -version
+      - name: Archive (unsigned)
+        script: |
+          xcodebuild archive \
+            -project SeMangBeiTu.xcodeproj \
+            -scheme SeMangBeiTu \
+            -configuration Release \
+            -destination "generic/platform=iOS" \
+            -archivePath build/SeMangBeiTu.xcarchive \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO
+      - name: Package IPA (unsigned)
+        script: |
+          APP_PATH="build/SeMangBeiTu.xcarchive/Products/Applications/SeMangBeiTu.app"
+          ls -la "$APP_PATH"
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -r SeMangBeiTu-unsigned.ipa Payload
+          ls -lh SeMangBeiTu-unsigned.ipa
+          unzip -l SeMangBeiTu-unsigned.ipa | head -20
+    artifacts:
+      - SeMangBeiTu-unsigned.ipa
